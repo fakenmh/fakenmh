@@ -37,8 +37,8 @@ const marcelo = {
 <td width="50%" valign="top">
 <a href="https://github.com/fakenmh/rental-agent-orchestration-lab"><img src="./assets/quest-01.png" width="100%" alt="Quest 01 — Rental Agent, n8n e orquestração"></a>
 <h3>Orquestração de agente de locação</h3>
-<p>Orquestrador modular com sete ferramentas: período, localidades, ofertas, checkout, pré-reserva, pagamento e status.</p>
-<p><strong>n8n · 9 workflows · 31 testes locais</strong></p>
+<p>Orquestrador modular com sete ferramentas e motor complementar de cálculo de diárias, mensalidades e adicionais simulados.</p>
+<p><strong>n8n · 9 workflows · 57 testes locais</strong></p>
 <a href="https://github.com/fakenmh/rental-agent-orchestration-lab">Explorar repositório →</a>
 </td>
 <td width="50%" valign="top">
@@ -51,18 +51,18 @@ const marcelo = {
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/fakenmh/agent-eval-lab"><img src="./assets/quest-03.png" width="100%" alt="Quest 03 — Agent Eval, Node.js e testes"></a>
-<h3>Agent Eval Lab</h3>
-<p>Avaliação de ações de agentes, handoff humano e proteção contra ações duplicadas.</p>
-<p><strong>Node.js · 8 testes locais</strong></p>
-<a href="https://github.com/fakenmh/agent-eval-lab">Explorar repositório →</a>
+<a href="https://github.com/fakenmh/ai-document-processing-lab"><img src="./assets/quest-03.png" width="100%" alt="Quest 03 — Document AI, validação e integração"></a>
+<h3>AI Document Processing</h3>
+<p>Pipeline de auditoria e extração documental simulada, cadastro, controle de duplicidade e integração com ERP fictício.</p>
+<p><strong>Node.js · 14 testes locais</strong></p>
+<a href="https://github.com/fakenmh/ai-document-processing-lab">Explorar repositório →</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/fakenmh/webhook-integration-lab"><img src="./assets/quest-04.png" width="100%" alt="Quest 04 — Webhook Lab, Node.js e integração"></a>
-<h3>Webhook Integration Lab</h3>
-<p>Recepção de eventos, validação, idempotência e reconciliação de respostas ambíguas.</p>
-<p><strong>Node.js · 10 testes locais</strong></p>
-<a href="https://github.com/fakenmh/webhook-integration-lab">Explorar repositório →</a>
+<a href="https://github.com/fakenmh/automated-reporting-lab"><img src="./assets/quest-04.png" width="100%" alt="Quest 04 — Automated Reporting, dados e automação"></a>
+<h3>Automated Reporting</h3>
+<p>Relatório diário com transformação de dados, controle de fuso horário, planilha e notificação simuladas.</p>
+<p><strong>Node.js · 12 testes locais</strong></p>
+<a href="https://github.com/fakenmh/automated-reporting-lab">Explorar repositório →</a>
 </td>
 </tr>
 </table>
