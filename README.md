@@ -51,14 +51,14 @@ const marcelo = {
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/fakenmh/ai-document-processing-lab"><img src="./assets/quest-03.png" width="100%" alt="Quest 03 — Document AI, validação e integração"></a>
+<a href="https://github.com/fakenmh/ai-document-processing-lab"><img src="./assets/quest-03-document-ai.png" width="100%" alt="Quest 03 — Document AI, validação e integração"></a>
 <h3>AI Document Processing</h3>
 <p>Pipeline de auditoria e extração documental simulada, cadastro, controle de duplicidade e integração com ERP fictício.</p>
 <p><strong>Node.js · 14 testes locais</strong></p>
 <a href="https://github.com/fakenmh/ai-document-processing-lab">Explorar repositório →</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/fakenmh/automated-reporting-lab"><img src="./assets/quest-04.png" width="100%" alt="Quest 04 — Automated Reporting, dados e automação"></a>
+<a href="https://github.com/fakenmh/automated-reporting-lab"><img src="./assets/quest-04-reporting.png" width="100%" alt="Quest 04 — Automated Reporting, dados e automação"></a>
 <h3>Automated Reporting</h3>
 <p>Relatório diário com transformação de dados, controle de fuso horário, planilha e notificação simuladas.</p>
 <p><strong>Node.js · 12 testes locais</strong></p>
