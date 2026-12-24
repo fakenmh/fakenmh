@@ -28,29 +28,46 @@ const marcelo = {
 **Integrações:** APIs REST, webhooks, JSON, CRM e WhatsApp.  
 **Operação:** Docker, EasyPanel, testes, logs e investigação de falhas.
 
+<img src="./assets/quest-select.png" width="100%" alt="Select a quest: quatro projetos">
+
 ## Projetos em destaque
 
-### Quest 01 · Orquestração de um agente de locação
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/fakenmh/rental-agent-orchestration-lab"><img src="./assets/quest-01.png" width="100%" alt="Quest 01 — Rental Agent, n8n e orquestração"></a>
+<h3>Orquestração de agente de locação</h3>
+<p>Orquestrador modular com sete ferramentas: período, localidades, ofertas, checkout, pré-reserva, pagamento e status.</p>
+<p><strong>n8n · 9 workflows · 31 testes locais</strong></p>
+<a href="https://github.com/fakenmh/rental-agent-orchestration-lab">Explorar repositório →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/fakenmh/aqua-reminder-showcase"><img src="./assets/quest-02.png" width="100%" alt="Quest 02 — Aqua Reminder, Android e Kotlin"></a>
+<h3>Aqua Reminder</h3>
+<p>App Android de lembretes e acompanhamento pessoal. Showcase de arquitetura e fluxos, com persistência local.</p>
+<p><strong>Kotlin · Jetpack Compose · Room</strong></p>
+<a href="https://github.com/fakenmh/aqua-reminder-showcase">Explorar showcase →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/fakenmh/agent-eval-lab"><img src="./assets/quest-03.png" width="100%" alt="Quest 03 — Agent Eval, Node.js e testes"></a>
+<h3>Agent Eval Lab</h3>
+<p>Avaliação de ações de agentes, handoff humano e proteção contra ações duplicadas.</p>
+<p><strong>Node.js · 8 testes locais</strong></p>
+<a href="https://github.com/fakenmh/agent-eval-lab">Explorar repositório →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/fakenmh/webhook-integration-lab"><img src="./assets/quest-04.png" width="100%" alt="Quest 04 — Webhook Lab, Node.js e integração"></a>
+<h3>Webhook Integration Lab</h3>
+<p>Recepção de eventos, validação, idempotência e reconciliação de respostas ambíguas.</p>
+<p><strong>Node.js · 10 testes locais</strong></p>
+<a href="https://github.com/fakenmh/webhook-integration-lab">Explorar repositório →</a>
+</td>
+</tr>
+</table>
 
-Recriação independente de uma arquitetura modular de automação: um orquestrador e sete ferramentas isoladas para validação de período, localidades, consulta de ofertas, preparação do fechamento, pré-reserva, pagamento simulado e consulta de status. Inclui nove arquivos JSON de workflows para avaliação em n8n, com dados e operações fictícias, e 31 testes locais. A importação e execução no n8n deverão ser validadas em uma instância isolada.
-
-[n8n Rental Agent Orchestration Lab →](https://github.com/fakenmh/rental-agent-orchestration-lab)
-
-### Quest 02 · Aqua Reminder
-
-Aplicativo Android voltado a lembretes e acompanhamento pessoal, com Kotlin, Jetpack Compose e persistência local. O showcase apresenta sua arquitetura e fluxos principais sem divulgar o código privado.
-
-[Aqua Reminder Showcase →](https://github.com/fakenmh/aqua-reminder-showcase)
-
-### Laboratórios técnicos
-
-| **Quest 03 · Agent Eval Lab** | **Quest 04 · Webhook Integration Lab** |
-| :--- | :--- |
-| Avaliação de ações de agentes conversacionais, handoff humano e controle de duplicidade. | Webhooks, validação de eventos, idempotência e reconciliação de falhas. |
-| Node.js · 8 testes locais | Node.js · 10 testes locais |
-| [Explorar projeto →](https://github.com/fakenmh/agent-eval-lab) | [Explorar projeto →](https://github.com/fakenmh/webhook-integration-lab) |
-
-Os laboratórios são projetos demonstrativos independentes, com dados fictícios e serviços simulados. Não utilizam credenciais, informações de clientes ou código comercial.
+Laboratórios demonstrativos independentes: dados fictícios e serviços simulados, sem credenciais, informações de clientes ou código comercial. A importação e execução dos workflows no n8n ainda precisam ser validadas em ambiente isolado.
 
 ---
 
